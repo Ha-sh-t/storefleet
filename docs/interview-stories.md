@@ -1,0 +1,1 @@
+what I chose and the trade-off , plus 3 lines about : problem , my decision , result
